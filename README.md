@@ -12,6 +12,17 @@ Cours **GEN1243 — Conception des systèmes digitaux** · Université du Québe
 
 🎬 **[Voir la vidéo de démonstration](https://uqoca-my.sharepoint.com/:v:/g/personal/tahd02_uqo_ca/EZc60AcmH0tMtAVI7EcnHhYBYoZkesA_ToMCkn1wllObRA)**
 
+## English summary
+
+Automated railway level-crossing controller written entirely in VHDL on a DE1-SoC (Cyclone V) board.
+
+Detects trains in both directions with redundant HC-SR04 ultrasonic sensors.
+Lowers and raises the barrier with a servo (50 Hz PWM), drives the road and train lights, shows STOP on the 7-segment displays and sounds a buzzer.
+A fifth sensor watches the track: if an obstacle is detected, the train light flashes red to stop the train.
+Manual mode protected by a 4-bit PIN entered on the board switches.
+Uses only 1 % of the FPGA logic (360 ALMs).
+
+Team project (3 students), Digital Systems Design (GEN1243), Université du Québec en Outaouais, Fall 2024. See the demo video link above.
 ---
 
 ## Fonctionnalités
