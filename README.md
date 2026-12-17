@@ -10,7 +10,9 @@
 Projet de fin de session réalisé en équipe de trois : **Tahoc Wokam Durrice Léa**, **Soma Marion Laurence Malika** et **Mbiandou Mbiadjeu Morel Bonheur**.
 Cours **GEN1243 — Conception des systèmes digitaux** · Université du Québec en Outaouais · Automne 2024
 
-🎬 **[Voir la vidéo de démonstration](https://uqoca-my.sharepoint.com/:v:/g/personal/tahd02_uqo_ca/EZc60AcmH0tMtAVI7EcnHhYBYoZkesA_ToMCkn1wllObRA)**
+**🎬 Vidéo de démonstration (5 min 30) :** cliquez sur l'image pour la regarder sur YouTube.
+
+[![Vidéo de démonstration du passage à niveau sur FPGA](https://img.youtube.com/vi/NWPDd0Nq_7Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=NWPDd0Nq_7Y)
 
 ## English summary
 
@@ -22,7 +24,7 @@ A fifth sensor watches the track: if an obstacle is detected, the train light fl
 Manual mode protected by a 4-bit PIN entered on the board switches.
 Uses only 1 % of the FPGA logic (360 ALMs).
 
-Team project (3 students), Digital Systems Design (GEN1243), Université du Québec en Outaouais, Fall 2024. See the demo video link above.
+Team project (3 students), Digital Systems Design (GEN1243), Université du Québec en Outaouais, Fall 2024. See the demo video above (YouTube).
 ---
 
 ## Fonctionnalités
